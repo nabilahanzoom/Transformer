@@ -1,0 +1,35 @@
+==== MODEL EVALUATION STARTED ====
+Test samples: 222
+Disease classes: 15
+Context classes: 2
+Tokenizer loaded.
+Model loaded on device: cpu
+
+==============================
+        DISEASE RESULTS (PER CLASS)
+==============================
+Overall Accuracy : 0.7162
+Amyotrophic Lateral Sclerosis - Precision: 0.7500, Recall: 0.7500, F1 Score: 0.7500, Support: 4
+Brain Neoplasms      - Precision: 0.4000, Recall: 1.0000, F1 Score: 0.5714, Support: 2
+Cholangiocarcinoma   - Precision: 0.5000, Recall: 0.5714, F1 Score: 0.5333, Support: 7
+Esophageal Neoplasms - Precision: 0.6429, Recall: 0.5625, F1 Score: 0.6000, Support: 16
+Glioblastoma         - Precision: 1.0000, Recall: 0.1250, F1 Score: 0.2222, Support: 8
+Glioma               - Precision: 0.6154, Recall: 1.0000, F1 Score: 0.7619, Support: 8
+Hematologic Neoplasms - Precision: 0.3333, Recall: 0.3333, F1 Score: 0.3333, Support: 3
+Leukemia             - Precision: 0.8205, Recall: 0.9143, F1 Score: 0.8649, Support: 35
+Lung Neoplasms       - Precision: 0.7400, Recall: 0.8409, F1 Score: 0.7872, Support: 44
+Lymphoma             - Precision: 0.8667, Recall: 0.7429, F1 Score: 0.8000, Support: 35
+Medulloblastoma      - Precision: 1.0000, Recall: 0.3636, F1 Score: 0.5333, Support: 11
+Multiple Myeloma     - Precision: 0.8125, Recall: 0.8667, F1 Score: 0.8387, Support: 15
+Neuroblastoma        - Precision: 0.3000, Recall: 0.5000, F1 Score: 0.3750, Support: 6
+Osteosarcoma         - Precision: 0.6500, Recall: 0.6190, F1 Score: 0.6341, Support: 21
+Rectal Neoplasms     - Precision: 0.6000, Recall: 0.4286, F1 Score: 0.5000, Support: 7
+
+==============================
+        CONTEXT RESULTS (PER CLASS)
+==============================
+Overall Accuracy : 0.7117
+blood_cancer         - Precision: 0.6622, Recall: 0.5568, F1 Score: 0.6049, Support: 88
+non_blood_cancer     - Precision: 0.7365, Recall: 0.8134, F1 Score: 0.7730, Support: 134
+
+==== EVALUATION COMPLETED SUCCESSFULLY ====

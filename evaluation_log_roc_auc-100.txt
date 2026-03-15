@@ -1,0 +1,41 @@
+==== MODEL EVALUATION STARTED ====
+Test samples: 222
+Disease classes: 15
+Context classes: 2
+Tokenizer loaded.
+Model loaded on device: cpu
+
+==============================
+        DISEASE RESULTS (PER CLASS)
+==============================
+Overall Accuracy : 0.6937
+Amyotrophic Lateral Sclerosis - Precision: 0.7500, Recall: 0.7500, F1 Score: 0.7500, Support: 4
+Brain Neoplasms      - Precision: 0.3333, Recall: 1.0000, F1 Score: 0.5000, Support: 2
+Cholangiocarcinoma   - Precision: 0.5556, Recall: 0.7143, F1 Score: 0.6250, Support: 7
+Esophageal Neoplasms - Precision: 0.5625, Recall: 0.5625, F1 Score: 0.5625, Support: 16
+Glioblastoma         - Precision: 0.5000, Recall: 0.1250, F1 Score: 0.2000, Support: 8
+Glioma               - Precision: 0.7778, Recall: 0.8750, F1 Score: 0.8235, Support: 8
+Hematologic Neoplasms - Precision: 0.2000, Recall: 0.6667, F1 Score: 0.3077, Support: 3
+Leukemia             - Precision: 0.8387, Recall: 0.7429, F1 Score: 0.7879, Support: 35
+Lung Neoplasms       - Precision: 0.7778, Recall: 0.7955, F1 Score: 0.7865, Support: 44
+Lymphoma             - Precision: 0.7931, Recall: 0.6571, F1 Score: 0.7188, Support: 35
+Medulloblastoma      - Precision: 0.7778, Recall: 0.6364, F1 Score: 0.7000, Support: 11
+Multiple Myeloma     - Precision: 0.7778, Recall: 0.9333, F1 Score: 0.8485, Support: 15
+Neuroblastoma        - Precision: 0.4000, Recall: 0.6667, F1 Score: 0.5000, Support: 6
+Osteosarcoma         - Precision: 0.7222, Recall: 0.6190, F1 Score: 0.6667, Support: 21
+Rectal Neoplasms     - Precision: 0.5000, Recall: 0.4286, F1 Score: 0.4615, Support: 7
+
+==============================
+        CONTEXT RESULTS (PER CLASS)
+==============================
+Overall Accuracy : 0.6667
+blood_cancer         - Precision: 0.6129, Recall: 0.4318, F1 Score: 0.5067, Support: 88
+non_blood_cancer     - Precision: 0.6875, Recall: 0.8209, F1 Score: 0.7483, Support: 134
+
+==============================
+        ROC-AUC SCORES
+==============================
+Disease ROC-AUC: 0.9590
+Context ROC-AUC: 0.7302
+
+==== EVALUATION COMPLETED SUCCESSFULLY ====

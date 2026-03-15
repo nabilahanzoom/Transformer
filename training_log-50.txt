@@ -1,0 +1,260 @@
+==== MiRNA Disease Transformer Training Started ====
+Train samples: 664
+Validation samples: 222
+Disease classes: 15
+Context classes: 2
+Tokenizer saved.
+Using device: cpu
+
+Epoch 1/50
+Train Loss: 2.7827
+Validation Disease Accuracy: 0.4414
+Validation Context Accuracy: 0.6036
+
+Epoch 2/50
+Train Loss: 1.9659
+Validation Disease Accuracy: 0.5541
+Validation Context Accuracy: 0.6351
+
+Epoch 3/50
+Train Loss: 1.6235
+Validation Disease Accuracy: 0.5721
+Validation Context Accuracy: 0.6667
+
+Epoch 4/50
+Train Loss: 1.3737
+Validation Disease Accuracy: 0.5946
+Validation Context Accuracy: 0.6982
+
+Epoch 5/50
+Train Loss: 1.1841
+Validation Disease Accuracy: 0.6261
+Validation Context Accuracy: 0.7162
+
+Epoch 6/50
+Train Loss: 1.0414
+Validation Disease Accuracy: 0.6306
+Validation Context Accuracy: 0.7342
+
+Epoch 7/50
+Train Loss: 0.9363
+Validation Disease Accuracy: 0.6441
+Validation Context Accuracy: 0.7387
+
+Epoch 8/50
+Train Loss: 0.8397
+Validation Disease Accuracy: 0.6441
+Validation Context Accuracy: 0.7297
+
+Epoch 9/50
+Train Loss: 0.7576
+Validation Disease Accuracy: 0.6396
+Validation Context Accuracy: 0.7477
+
+Epoch 10/50
+Train Loss: 0.6993
+Validation Disease Accuracy: 0.6441
+Validation Context Accuracy: 0.7387
+
+Epoch 11/50
+Train Loss: 0.6386
+Validation Disease Accuracy: 0.6532
+Validation Context Accuracy: 0.7342
+
+Epoch 12/50
+Train Loss: 0.5912
+Validation Disease Accuracy: 0.6577
+Validation Context Accuracy: 0.7387
+
+Epoch 13/50
+Train Loss: 0.5434
+Validation Disease Accuracy: 0.6622
+Validation Context Accuracy: 0.7477
+
+Epoch 14/50
+Train Loss: 0.5157
+Validation Disease Accuracy: 0.6757
+Validation Context Accuracy: 0.7207
+
+Epoch 15/50
+Train Loss: 0.4813
+Validation Disease Accuracy: 0.6622
+Validation Context Accuracy: 0.7387
+
+Epoch 16/50
+Train Loss: 0.4562
+Validation Disease Accuracy: 0.6622
+Validation Context Accuracy: 0.7342
+
+Epoch 17/50
+Train Loss: 0.4334
+Validation Disease Accuracy: 0.6757
+Validation Context Accuracy: 0.7297
+
+Epoch 18/50
+Train Loss: 0.4193
+Validation Disease Accuracy: 0.6802
+Validation Context Accuracy: 0.7432
+
+Epoch 19/50
+Train Loss: 0.3952
+Validation Disease Accuracy: 0.6847
+Validation Context Accuracy: 0.7252
+
+Epoch 20/50
+Train Loss: 0.3745
+Validation Disease Accuracy: 0.6712
+Validation Context Accuracy: 0.7252
+
+Epoch 21/50
+Train Loss: 0.3696
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7387
+
+Epoch 22/50
+Train Loss: 0.3484
+Validation Disease Accuracy: 0.6892
+Validation Context Accuracy: 0.7297
+
+Epoch 23/50
+Train Loss: 0.3416
+Validation Disease Accuracy: 0.6802
+Validation Context Accuracy: 0.7342
+
+Epoch 24/50
+Train Loss: 0.3211
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7477
+
+Epoch 25/50
+Train Loss: 0.3184
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7342
+
+Epoch 26/50
+Train Loss: 0.3075
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7297
+
+Epoch 27/50
+Train Loss: 0.3057
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7342
+
+Epoch 28/50
+Train Loss: 0.2980
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7252
+
+Epoch 29/50
+Train Loss: 0.2965
+Validation Disease Accuracy: 0.6982
+Validation Context Accuracy: 0.7297
+
+Epoch 30/50
+Train Loss: 0.2833
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7342
+
+Epoch 31/50
+Train Loss: 0.2824
+Validation Disease Accuracy: 0.6982
+Validation Context Accuracy: 0.7342
+
+Epoch 32/50
+Train Loss: 0.2762
+Validation Disease Accuracy: 0.6982
+Validation Context Accuracy: 0.7342
+
+Epoch 33/50
+Train Loss: 0.2731
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7342
+
+Epoch 34/50
+Train Loss: 0.2628
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7297
+
+Epoch 35/50
+Train Loss: 0.2674
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7387
+
+Epoch 36/50
+Train Loss: 0.2585
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7342
+
+Epoch 37/50
+Train Loss: 0.2607
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7387
+
+Epoch 38/50
+Train Loss: 0.2521
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7387
+
+Epoch 39/50
+Train Loss: 0.2539
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7342
+
+Epoch 40/50
+Train Loss: 0.2487
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7432
+
+Epoch 41/50
+Train Loss: 0.2488
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7432
+
+Epoch 42/50
+Train Loss: 0.2468
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7432
+
+Epoch 43/50
+Train Loss: 0.2425
+Validation Disease Accuracy: 0.7072
+Validation Context Accuracy: 0.7387
+
+Epoch 44/50
+Train Loss: 0.2441
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7387
+
+Epoch 45/50
+Train Loss: 0.2379
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7387
+
+Epoch 46/50
+Train Loss: 0.2364
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7342
+
+Epoch 47/50
+Train Loss: 0.2408
+Validation Disease Accuracy: 0.7027
+Validation Context Accuracy: 0.7342
+
+Epoch 48/50
+Train Loss: 0.2426
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7387
+
+Epoch 49/50
+Train Loss: 0.2386
+Validation Disease Accuracy: 0.7072
+Validation Context Accuracy: 0.7297
+
+Epoch 50/50
+Train Loss: 0.2334
+Validation Disease Accuracy: 0.6937
+Validation Context Accuracy: 0.7342
+
+Model saved at saved_models/model.pth
+==== Training Completed Successfully ====
